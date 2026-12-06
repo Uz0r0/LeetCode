@@ -1,0 +1,13 @@
+# 283 Move Zeroes
+# Runtime: 8ms
+# Memory: 13.45MB
+
+def moveZeroes(nums):
+  l = 0
+
+  for r in range(len(nums)):
+    if nums[r] != 0:
+      nums[r], nums[l] = nums[l], nums[r]
+      l += 1
+        
+  return nums
