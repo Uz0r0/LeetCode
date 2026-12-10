@@ -2,7 +2,6 @@
 # Runtime: 1ms
 # Memory: 12.12MB
 
-
 def findComplement(num):
   num = format(num, "b")
   ans = []
